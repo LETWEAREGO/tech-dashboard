@@ -1,8 +1,9 @@
 {
-  "lastUpdated": "2026-11-15T04:30:00.893Z",
+  "lastUpdated": "2026-11-22T04:44:11.503Z",
   "domainStatuses": {
-    "ai": "核心开源框架最新版本：OpenAI SDK v3.51.0、HuggingFace Transformers v5.23.0、PyTorch v2.15.0。学术前沿聚焦方向：LLM、Agent、Diffusion。",
-    "lang": "各语言最新稳定版：Rust 1.100.0（2026-11-12）、Node.js v27.0.0-alpha.0.1.0（2026-11-12）。Rust Blog 近期文章：Announcing Rust 1.100.0、Google Summer of Code 2026 results。Python Blog 近期文章：Python 3.16.0 alpha 2 is now available、Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out。Go Blog 近期文章：Go Turns 17、A new Go API for JSON。",
-    "quantum": "近期学术研究聚焦：Quantum、Hybrid。最新论文涵盖：\"Long-lived light-driven bimagnons at fin…\"、\"Discrete Time Crystals from Anti-Unitary…\"、\"Ensemble phase transitions in measuremen…\"等。"
+    "ai": "核心开源框架最新版本：OpenAI SDK v3.57.0、HuggingFace Transformers v5.24.0、PyTorch v2.15.0。学术前沿聚焦方向：LLM、Agent、Diffusion、Transformer。",
+    "lang": "各语言最新稳定版：Rust 1.100.0（2026-11-12）、Node.js v27.0.0-alpha.0.1.1（2026-11-17）。Rust Blog 近期文章：Enabling the parallel frontend on nightly、Announcing Rust 1.100.0。Python Blog 近期文章：XTM Transifex sponsors Python’s documentation translations、Python 3.16.0 alpha 2 is now available。Go Blog 近期文章：Go Turns 17、A new Go API for JSON。",
+    "quantum": "近期学术研究聚焦：Quantum、Simulation。最新论文涵盖：\"High-temperature Gibbs states are unifor…\"、\"Local velocimetry for atomic superfluids…\"、\"Query-Optimal Quantum Minimum Finding fr…\"等。",
+    "robot": "学术热点：Manipulation、Humanoid。代表性论文：\"One Prior, Two Dynamics: Repurposing Video Di…\"、\"AgentRoboCritic: Understanding the Capability…\"。"
   }
 }
