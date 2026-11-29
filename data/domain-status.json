@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-22T04:44:11.503Z",
+  "lastUpdated": "2026-11-29T05:12:55.353Z",
   "domainStatuses": {
-    "ai": "核心开源框架最新版本：OpenAI SDK v3.57.0、HuggingFace Transformers v5.24.0、PyTorch v2.15.0。学术前沿聚焦方向：LLM、Agent、Diffusion、Transformer。",
-    "lang": "各语言最新稳定版：Rust 1.100.0（2026-11-12）、Node.js v27.0.0-alpha.0.1.1（2026-11-17）。Rust Blog 近期文章：Enabling the parallel frontend on nightly、Announcing Rust 1.100.0。Python Blog 近期文章：XTM Transifex sponsors Python’s documentation translations、Python 3.16.0 alpha 2 is now available。Go Blog 近期文章：Go Turns 17、A new Go API for JSON。",
-    "quantum": "近期学术研究聚焦：Quantum、Simulation。最新论文涵盖：\"High-temperature Gibbs states are unifor…\"、\"Local velocimetry for atomic superfluids…\"、\"Query-Optimal Quantum Minimum Finding fr…\"等。",
-    "robot": "学术热点：Manipulation、Humanoid。代表性论文：\"One Prior, Two Dynamics: Repurposing Video Di…\"、\"AgentRoboCritic: Understanding the Capability…\"。"
+    "ai": "核心开源框架最新版本：OpenAI SDK v3.60.0、HuggingFace Transformers v5.24.1、PyTorch v2.15.0。学术前沿聚焦方向：Agent、Transformer、Generation。",
+    "lang": "各语言最新稳定版：Rust 1.100.1（2026-11-27）、Node.js v27.0.0-alpha.0.2.0（2026-11-26）。Rust Blog 近期文章：Announcing Rust 1.100.1、Enabling the parallel frontend on nightly。Python Blog 近期文章：XTM Transifex sponsors Python’s documentation translations、Python 3.16.0 alpha 2 is now available。Go Blog 近期文章：Go Turns 17、A new Go API for JSON。",
+    "quantum": "近期学术研究聚焦：Quantum、Entangle。最新论文涵盖：\"Vacuum correlation measures as CFT parti…\"、\"Bound Entanglement with Negative Partial…\"、\"Complementary mechanisms of critical qua…\"等。",
+    "robot": "学术热点：VLA、Navigation。代表性论文：\"DexLink: Synthesizing Dexterous Behaviors fro…\"、\"MERLoc: Robust Robot Localization in Dynamic …\"。"
   }
 }
