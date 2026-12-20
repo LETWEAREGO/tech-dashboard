@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-13T11:21:34.952Z",
+  "lastUpdated": "2026-12-20T03:22:04.804Z",
   "domainStatuses": {
-    "ai": "核心开源框架最新版本：OpenAI SDK v3.68.0、HuggingFace Transformers v5.27.1、PyTorch v2.15.0。学术前沿聚焦方向：LLM、Agent、Generation。",
-    "lang": "各语言最新稳定版：Rust 1.100.1（2026-11-27）、Node.js v27.0.0-alpha.0.3.0（2026-12-09）。Rust Blog 近期文章：Announcing Rust 1.100.1、Enabling the parallel frontend on nightly。Python Blog 近期文章：Python 3.15.3 and 3.14.11 are out、XTM Transifex sponsors Python’s documentation translations。Go Blog 近期文章：Go Turns 17、A new Go API for JSON。",
-    "quantum": "近期学术研究聚焦：Quantum、Qubit。最新论文涵盖：\"Nanocavity-enabled anti-Stokes initialis…\"、\"Quantum dynamics of repeated Gutzwiller …\"、\"An efficient quantum Fourier transform o…\"等。",
-    "robot": "学术热点：Humanoid。代表性论文：\"Generative Action Synthesis: Inferring Robot …\"、\"DexReach: GPU-Accelerated, Task-Driven Whole-…\"。"
+    "ai": "核心开源框架最新版本：OpenAI SDK v3.74.1、HuggingFace Transformers v5.27.1、PyTorch v2.16.0。学术前沿聚焦方向：Agent、Diffusion。",
+    "lang": "各语言最新稳定版：Rust 1.100.1（2026-11-27）、Node.js v27.0.0-alpha.0.4.0（2026-12-17）。Rust Blog 近期文章：crates.io: API changes for crate versions、Announcing rustup 1.29.4。Python Blog 近期文章：Python 3.16.0 alpha 3 is now available、Stable ABI for Free-Threaded Builds。Go Blog 近期文章：Go, 256-bit ECC, and Post-Quantum Cryptography、Go Contributions in the LLM Era。",
+    "quantum": "近期学术研究聚焦：Quantum、Simulation。最新论文涵盖：\"Algebraic structures from lattice surger…\"、\"Neither Hermitian nor Markovian: memory …\"、\"Imaging spin-glass formation one flip at…\"等。",
+    "robot": "代表性论文：\"MEO-WM: Multi-view Efficiency-Oriented World …\"、\"Hybrid Analytic Differentiability for Physics…\"。"
   }
 }
